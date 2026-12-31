@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/megasena",
+      "destination": "https://ttmegasena.vercel.app/"
+    },
+    {
+      "source": "/megasena/:path*",
+      "destination": "https://ttmegasena.vercel.app/:path*"
+    }
+  ]
+}
